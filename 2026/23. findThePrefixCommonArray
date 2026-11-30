@@ -1,0 +1,17 @@
+class Solution(object):
+    def findThePrefixCommonArray(self, A, B):
+        """
+        :type A: List[int]
+        :type B: List[int]
+        :rtype: List[int]
+        """
+        resultStore=[]
+        Bcurrrent=[]
+        for i in range(len(A)):
+            Bcurrrent.append(B[i])
+            result=0
+            for j in range(i+1):
+                if A[j] in Bcurrrent:
+                    result=result+1
+            resultStore.append(result)
+        return resultStore
