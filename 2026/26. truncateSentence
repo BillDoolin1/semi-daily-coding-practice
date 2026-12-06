@@ -1,0 +1,19 @@
+class Solution(object):
+    def truncateSentence(self, s, k):
+        """
+        :type s: str
+        :type k: int
+        :rtype: str
+        """
+        words = s.split(" ")
+        return " ".join(words[0:k])
+
+        """
+        word=""
+        for count in range(len(s)):
+            if s[count]==" ":
+                k=k-1
+            if k==0:
+                return word
+            word+=s[count]
+        return word        """
