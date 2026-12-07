@@ -1,0 +1,22 @@
+class Solution(object):
+    def canAliceWin(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: bool
+        """
+        single=0
+        double=0
+        for i in range(len(nums)):
+            if nums[i]>=10:
+                double+=nums[i]
+            else:
+                single+=nums[i]
+        if(single==double):
+            return False
+        return True
+
+    """"
+    class Solution:
+    def canAliceWin(self, nums: List[int]) -> bool:
+        return sum(n if n < 10 else -n for n in nums) != 0
+    """"
